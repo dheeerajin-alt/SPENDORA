@@ -230,6 +230,13 @@ const d=analyse(text);if(!d||!d.list.length)return fail('No transactions found. 
 if(e.target.id=='restore'){try{const d=JSON.parse(await e.target.files[0].text());if(!valid(d))throw 0;db=d;broken=false;save();render();say('Backup restored.')}catch(x){say('That is not a valid SPENDORA backup.')}}};
 let shownDay=now().slice(0,10);document.addEventListener('visibilitychange',()=>{const day=now().slice(0,10);if(!document.hidden&&!edit&&day!=shownDay){if(month==shownDay.slice(0,7))month=day.slice(0,7);shownDay=day;render()}});
 render();
+  <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SPENDORA</title>
+
+  <link rel="icon" type="image/svg+xml" href='data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><circle cx="128" cy="128" r="124" fill="%23ffffff"/><path fill="%230b875b" d="M122 18 A110 110 0 0 0 38 78 L122 122 Z"/><path fill="%230e8f86" d="M32 92 A110 110 0 0 0 64 202 L122 134 Z"/><rect x="84" y="168" width="22" height="36" rx="3" fill="%230b875b"/><rect x="114" y="144" width="22" height="60" rx="3" fill="%230e8f86"/><rect x="144" y="118" width="22" height="86" rx="3" fill="%230d6f73"/><rect x="174" y="92" width="22" height="112" rx="3" fill="%23132333"/><path fill="%23132333" d="M134 18 A110 110 0 1 1 74 214 L88 192 A84 84 0 1 0 134 44 Z"/><rect x="134" y="62" width="84" height="22" rx="4" fill="%23132333"/><rect x="148" y="50" width="10" height="24" rx="5" fill="#ffffff" stroke="%23132333" stroke-width="4"/><rect x="194" y="50" width="10" height="24" rx="5" fill="#ffffff" stroke="%23132333" stroke-width="4"/><g fill="%23132333"><rect x="142" y="96" width="14" height="12" rx="2"/><rect x="164" y="96" width="14" height="12" rx="2"/><rect x="186" y="96" width="14" height="12" rx="2"/><rect x="142" y="116" width="14" height="12" rx="2"/><rect x="164" y="116" width="14" height="12" rx="2"/><rect x="142" y="136" width="14" height="12" rx="2"/><rect x="164" y="136" width="14" height="12" rx="2"/></g></svg>' />
+</head>
 </script>
 </body>
 </html>
